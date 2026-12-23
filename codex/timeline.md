@@ -46,7 +46,7 @@ The Woodlands had become a quiet, mysterious place, where the forestfolk and bea
 
 ## Year 540 of the Old Oak: The Second Woodland Empire
 
-The current year. The "Openlands" didn't survive their Truthwatcher's death. Openhold survived as a vassal state of the Second Woodland Empire instead — a Truthwatcher still sits the old seat, but answers to the Emissary rather than ruling outright, an arrangement in place since Tinney Woodborne's own war ended it. Ashvale remains its own country to the east, smaller than it was. Farrowhold, a fourth country carved from what used to be bandit-held Salt Flats, sits independent in the north.
+The "Openlands" didn't survive their Truthwatcher's death. Openhold survived as a vassal state of the Second Woodland Empire instead — a Truthwatcher still sits the old seat, but answers to the Emissary rather than ruling outright, an arrangement in place since Tinney Woodborne's own war ended it. Ashvale remains its own country to the east, smaller than it was. Farrowhold, a fourth country carved from what used to be bandit-held Salt Flats, sits independent in the north.
 
 ### The Growing Wood
 
@@ -54,7 +54,11 @@ Everything else — most of the old Openland provinces, the Hinterland, and the 
 
 Fia of the Ampa, Emissary of the Old Oak as the title of Chancellor is now known in the Second Woodland Empire, hasn't answered Ashvale and Farrowhold's own formal protests with anything but silence and more trees, and they agree it is time to act. Openhold's own petitions on the same subject fare no better, for all the loyalty behind them.
 
-### Iron That Won't Bite
+### Year 548: Iron That Won't Bite
 
 The reason neither Ashvale nor Farrowhold has simply marched on the Empire's own border and settled it by force: little of what any of them has built since the last war works once it crosses into Empire ground — powder won't catch, barrels jam on nothing, compasses lose themselves past a certain treeline.
 The best-standing theory is that what holds in that ground is what's been sworn over: an oath-bound blade bites true, an untested one doesn't. Officers on every side have taken to swearing their soldiers to their weapons as cheap insurance. A thinner rumour out of Farrowhold claims someone there has already found the missing piece — a new-built weapon that bites without the oath — pointing at silver, though nobody's confirmed it or produced the thing itself.
+
+### Year 568: The Age of the Gentle Oak
+
+The current year. Fia's spirit has joined Marek's at the Old Oak, and she has not been heard of for twenty years. Sometimes, then wind carries their voices to the Woodlanders, clearer to some than to others. All claim to hear their wisdom and all claim to act in the name of the Old Oak. The elected leader of this new form of the Second Woodland Empire is the Actress, who has performed as Fia all her life and was judged best suited to voice her commands. But now, there are those who dispute her authenticity...
