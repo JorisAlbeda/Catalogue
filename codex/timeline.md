@@ -54,11 +54,17 @@ Everything else — most of the old Openland provinces, the Hinterland, and the 
 
 Fia of the Ampa, Emissary of the Old Oak as the title of Chancellor is now known in the Second Woodland Empire, hasn't answered Ashvale and Farrowhold's own formal protests with anything but silence and more trees, and they agree it is time to act. Openhold's own petitions on the same subject fare no better, for all the loyalty behind them.
 
-### Year 548: Iron That Won't Bite
+### Iron That Won't Bite
 
 The reason neither Ashvale nor Farrowhold has simply marched on the Empire's own border and settled it by force: little of what any of them has built since the last war works once it crosses into Empire ground — powder won't catch, barrels jam on nothing, compasses lose themselves past a certain treeline.
 The best-standing theory is that what holds in that ground is what's been sworn over: an oath-bound blade bites true, an untested one doesn't. Officers on every side have taken to swearing their soldiers to their weapons as cheap insurance. A thinner rumour out of Farrowhold claims someone there has already found the missing piece — a new-built weapon that bites without the oath — pointing at silver, though nobody's confirmed it or produced the thing itself.
 
-### Year 568: The Age of the Gentle Oak
+## Year 548 of the Old Oak: The Salted Shore
 
-The current year. Fia's spirit has joined Marek's at the Old Oak, and she has not been heard of for twenty years. Sometimes, then wind carries their voices to the Woodlanders, clearer to some than to others. All claim to hear their wisdom and all claim to act in the name of the Old Oak. The elected leader of this new form of the Second Woodland Empire is the Actress, who has performed as Fia all her life and was judged best suited to voice her commands. But now, there are those who dispute her authenticity...
+The wood had swallowed one village too many. Ashvale and Farrowhold formed an alliance and marched on the Second Woodland Empire under Geoffrey Elliot, a cattle drover known as the Rascal of Ashvale, who was given the army after outshooting every officer in it. Their powder wouldn't catch among the trees, so they brought salt instead, and killed the wood at Green Shore from the tideline up.
+Fia of the Ampa had rivals closer to home as well. Her own Truthwatcher, Senna Coldwell, took the staff of the Old Oak from her by force, hoping to order the trees to stand still, and lost it again within the season. Tib, a fae mender, wanted Marek Sten back, a Farrowhold man who had been held at Openhold for eight years, and she claimed the whole wood for the small folk living under its roots. The Darkest Secret changed hands five times that year, and it ended up where it had started, with Fia, who took it from Geoffrey on the salted beach.
+The war ended without a single exile. Fia made Citizens of both Geoffrey and Tib, swore to make the oaks more gentle, and named a constellation after the promise. A few nights later she went down to Marek's cell with Senna and Tib, put her finger against his, and followed him into the Old Oak. Neither of them has moved since. The oaks that Farrowhold had been expecting in its fields that month never came up.
+
+## Year 568 of the Old Oak: The Age of the Gentle Oak
+
+The current year. Fia's spirit has joined Marek's at the Old Oak, and she has not been heard of for twenty years. Sometimes, the wind carries their voices to the Woodlanders, clearer to some than to others. All claim to hear their wisdom and all claim to act in the name of the Old Oak. The elected leader of this new form of the Second Woodland Empire is the Actress, who has performed as Fia all her life and was judged best suited to voice her commands. But now, there are those who dispute her authenticity...
