@@ -2,7 +2,7 @@
 
 ## Description
 
-A hard climb above the Hinterland's own quarry road, high enough that an attacker declaring against anyone here fights at a real disadvantage — the ground itself favors whoever's already standing on it. Forge-smoke still hangs over the upper switchbacks some mornings, thin now compared to what it used to be. Bandit-held, and has been since long before the quarry below it fell quiet.
+A hard climb above the old quarry road, high enough that an attacker declaring against anyone here fights at a real disadvantage — the ground itself favors whoever's already standing on it. Forge-smoke still hangs over the upper switchbacks some mornings, thin now compared to what it used to be. Imperial ground now, with Cade Marrow's forge at work on it.
 
 ## History
 
@@ -14,10 +14,18 @@ Cade returned this season and drove the squatters off the forge yard by force, l
 
 Cade renamed it Oathforge the same week he retook it — no longer just the mountain his family happened to work, but the thing his own oath was actually sworn over.
 
+The forge has run without a break since Year 540, on ore hauled up from Openhold rather than from the mine below it, and every company of Openhold's Wallwatch now carries iron sworn on this mountain. It is the only working oath-forge anyone has been able to name in four countries, which has made a hard climb above a dead quarry road into somewhere people travel to on purpose.
+
+What stands on the mountain now is not the shed his grandfather worked in. Rebuilding it in Year 548 meant digging out the old footings, and two courses down they came into stonework nobody in the family had known was there — somebody had kept a forge on this exact spot long before the Marrows ever found the ground empty. The new yard was laid on top of it. The Ancient Forge, people have started calling it, a name that arrived before anyone thought to choose one.
+
+Since the old footings were opened the yard has turned out work that outlasts the hand that made it — pieces that hold their temper where ordinary iron goes dull, and that people travel a long way to commission and further to steal. Whatever the first smiths on this mountain knew, the ground appears to have remembered it.
+
+By Year 548 the maps counted the mountain among the Provinces.
+
 ## Garrison
 
 The Ironbound Line, Cade Marrow's own company, led by Sera Hollow.
 
 ## Location
 
-The Hinterland
+The Provinces

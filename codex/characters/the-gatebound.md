@@ -14,6 +14,8 @@ Two warbands' worth of Fertile Valley's own came in behind them a month later â€
 
 Took the valley on the second attempt and lost a whole company to it â€” eighty-odd dead in one morning on the north side, while the rest came round behind. What survives of the Gatebound has been left standing in those fields rather than marching on with Cade; they are Fertile Valley's garrison now, and half of them were farming it a month ago.
 
+Eight years on they are simply Fertile Valley's people, and Tam Ferris is closer to a magistrate than a captain. The valley's fields are worked again for the first time since the bandits had them, largely by the same hands that took them back.
+
 ## Location
 
 Garrisoning Fertile Valley, Hinterland

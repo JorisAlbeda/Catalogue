@@ -10,7 +10,11 @@ First guided one of Marek's caravans through backcountry no cart route was ever 
 
 ## Location
 
-Threadbare, Provinces — traveling with Marek Sten.
+The Provinces backcountry.
+
+## Status
+
+Active. Eight years on he is guiding again, for pay, for whoever is going somewhere a cart route was not meant to survive. He walked Marek Sten's ground until the man was taken and did not attach himself to anyone after — he was on retainer, not sworn, and says so when it comes up. Available to a new employer.
 
 ## Voice
 

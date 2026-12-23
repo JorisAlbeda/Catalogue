@@ -8,6 +8,10 @@ Three warbands raised out of Oathforge's own forge-town on a call put out in Tom
 
 Raised at Oathforge in Year 540, the first time Cade Marrow had climbed the switchback road since driving the squatters out of his family's yard. He put the call out under his father's name and it was answered inside a week, largely by people who had been waiting three years for the forge to ask them for something.
 
+Doubled inside a season. Marra put the word out through the forge-town a second time and another three hundred came up the switchback road — by then it was less a call to arms than a place for anyone with a grievance against the Wood to go and be useful about it.
+
+Never once fought. Cade stood them down the same season he raised them and they went back to the forge-town, where Marra Skeel keeps the debt-book again — a real one now, with the forge's own orders in it. They are the standing proof that six companies can be raised and spent on nothing, which several of them will tell you about at length.
+
 ## Location
 
 Traveling with Cade Marrow, Hinterland

@@ -8,9 +8,15 @@ An Ashvale woman of about fifty who has spent most of her adult life saying in p
 
 Came up the valley road to Fertile Valley in Year 540 with the crowds thanking Cade Marrow for taking Ashvale's capital back off the bandits, and stayed behind after they had gone to tell him the thanking was early. Her argument was that a freed capital is worth nothing if whoever holds it begins behaving like whoever held it before. He agreed with her out loud, which she had not planned for, and kept her at his side rather than sending her on — an arrangement she has not entirely stopped being suspicious of.
 
+Stayed on after the fighting stopped, which surprised her more than it surprised him. Eight years later she is still at Oathforge and still asking, roughly once a season, whether a man who sells sworn iron to the Empire's own vassal has become the thing he set out to pull down. He has never given her an answer she accepts. She has never left over it.
+
 ## Location
 
 Traveling with Cade Marrow, Hinterland
+
+## Status
+
+Active — born about Year 490; approaching sixty as of Year 548. Still at Oathforge, and still the loudest voice in it.
 
 ## Voice
 

@@ -10,7 +10,7 @@ that season and never once lost a relic he'd decided he wanted.
 
 ## History
 
-Recruited by Iona Ashe as her starting adviser at Buried
+Recruited by Iona Ashe as her first adviser at Buried
 Giant, revealed alongside her muster there the same day the Great Spire's guards doubled. Later in that campaign, he brought Iona word
 of the Spire's loss before the sun was up, flat and unsoftened —
 already asking after what the Chancellor paid to turn her people

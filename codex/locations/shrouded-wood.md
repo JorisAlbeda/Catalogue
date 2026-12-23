@@ -18,7 +18,7 @@ Tinney Woodborne came back through the fog two mornings after, alone and unescor
 
 ## Location
 
-Hinterland
+Cradle
 
 ## Garrison
 

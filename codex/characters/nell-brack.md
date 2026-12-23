@@ -18,8 +18,8 @@ He sent her east with three companies and no instructions past *hold it*, into a
 
 ## Location
 
-Ancient City, Hinterland
+The ford, Provinces.
 
 ## Status
 
-Active
+Active. She came out of the ruin when the trees came up through it, with two of her people and the griddle still across her back, and has not gone east again. Eight years on she cooks at the crossing where her mother's house used to stand, out of a lean-to she built against the old wall line, and feeds anyone who stops. She will not talk about the trees, and neither will the two who walked out with her.

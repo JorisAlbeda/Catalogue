@@ -20,7 +20,7 @@ Perrine Oswick rode on the site itself not long after, over the book Wynn had ca
 
 ## Present day
 
-Decades on, Wynn Ashe still holds this ground — old now, past fighting for it, but still the one who tends the Spire's own marker and tells anyone who asks what actually happened here.
+Wynn Ashe held this ground for the rest of his life, tending the Spire's own marker and telling anyone who asked what actually happened here. He died beside it in Year 556.
 
 ## Location
 
@@ -28,4 +28,4 @@ Unknown
 
 ## Garrison
 
-The Cairn Watch, down to its last warband after the fight with Perrine — Perrine's own, under Wynn Ashe's continuing local command, still stationed here.
+The Cairn Watch, down to its last warband after the fight with Perrine — Perrine's own, stationed here under Wynn Ashe until his death in Year 556.

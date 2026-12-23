@@ -14,10 +14,12 @@ Decades on, the ground has never gone back to any single banner. What trade stil
 
 That same Truthwatcher has since set a plain toll into the town's own ledger: nobody deals on Openhold's ground for free unless they already answer to the gate — the town's own people go on doing business as they always have, while everyone else pays for the privilege.
 
+The ground is more and more often called the Openhold Steppe now, mostly by those who come to it from outside the town, who see the grassland before they see the gate. Openhold's own people still just call it Openhold. Since the summer of Year 548 the town has had a Festival District inside the gate, where the ration stores used to be.
+
 ## Location
 
 Cradle
 
 ## Garrison
 
-No standing garrison of its own for years, since Ren Ashby's Farrow Company died to the last defending the gate against Wynn Ashe's siege — whatever bandit band walked in behind him once he withdrew held the ground for a time after. That's changed this year: Senna Coldwell, having finally claimed the Wallwatch's own command, has begun posting the Spearbound — the company she raised under Tavin Aldren — at the gate itself rather than keeping it entirely on her own board.
+No standing garrison of its own for years, since Ren Ashby's Farrow Company died to the last defending the gate against Wynn Ashe's siege — whatever bandit band walked in behind him once he withdrew held the ground for a time after. That changed in Year 540, when Senna Coldwell claimed the Wallwatch's own command and began posting the Spearbound, the company she raised under Tavin Aldren, at the gate itself. They have kept it ever since.

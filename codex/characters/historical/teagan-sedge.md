@@ -2,7 +2,7 @@
 
 ## Description
 
-Calloused hands and a long scar along one forearm from a raider's blade that didn't quite miss. Wears scavenged Ashvale watch-company leathers over her own company's plain grey sash, a fire-scorched signal-horn — pulled from her watchtower's ashes this spring — slung at her hip in place of the one that burned with it. Watches a room the way she watches a tree line: for whoever hasn't moved yet.
+Calloused hands and a long scar along one forearm from a raider's blade that didn't quite miss. Wore scavenged Ashvale watch-company leathers over her own company's plain grey sash, with a fire-scorched signal-horn, pulled from her watchtower's ashes, slung at her hip in place of the one that burned with it. Watched a room the way she watched a tree line: for whoever hadn't moved yet.
 
 ## History
 
@@ -14,17 +14,17 @@ She slipped free two days later when bandits overran the emptied ground, and wal
 
 She never took Openhold's throne, and once Tinney settled into it, never knelt to that one either — she made Salt Flats a country of its own instead, Farrowhold, named for Aleyn. Ruled it the rest of her working life, handed the Farrow Company to hands she trusted once her knees stopped trusting her, and never spoke Wynn's name at Salt Flats again.
 
+In Year 548 she watched Geoffrey Elliot shoot, and told her council that he was the best shot she had seen and no kind of captain. That summer he wrote to ask if she remembered a man called Marek Sten. She did, and wrote back the same day.
+
+She died in the winter of 551, in her chair, facing the window with the watchtower in it. Farrowhold blew every horn it had, once. The scorched one is kept in the council chamber, and nobody sits in front of it.
+
 ## Location
 
 Farrowhold, Provinces
 
 ## Status
 
-Active — old now, ruling Farrowhold in name more than in daily
-business, having long since handed the Farrow Company to hands she
-trusts. Still to be found at Salt Flats: the country's own elder, and
-a first-hand account of the Openhold war for anyone who asks rather than a
-story handed down secondhand.
+Deceased — Died Year 551, at Farrowhold, of old age.
 
 ## Voice
 

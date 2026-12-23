@@ -10,10 +10,12 @@ Raised the season the Ashvale Mine below the forge was folded into the Growing W
 
 Took the yard back at a cost — Corin Tass, one of the original three, given up to force the fight. Two remain, standing at Oathforge now as its own garrison rather than travelling on with Cade.
 
+Still the yard's garrison eight years on, and largely back at the furnaces they came from — the forge runs again, so most of them work a shift and stand a watch in the same week.
+
 ## Location
 
-Oathforge, Hinterland
+Oathforge, Provinces
 
 ## Voice
 
-Sera Hollow speaks for the line in short, work-floor orders — phrased the same way she once called out a batch to the next hand down the row. Gives the instruction before the reason, and only adds the reason at all if someone's slow to move. Even-tempered by habit, not patience — the same evenness a forge demands of anyone who works too close to it.
+Sera Hollow speaks for the line in short, work-floor orders — phrased the same way she once called out a batch to the next hand down the row. Gives the instruction before the reason, and only adds the reason at all if someone's slow to move. Slow to raise her voice out of habit rather than patience — the same restraint a forge demands of anyone who works too close to one.

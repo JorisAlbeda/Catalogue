@@ -12,6 +12,12 @@ It is speculated that the Narrow Pass is the most important reason that Ashvale 
 
 Renamed Greyrock Pass sometime after Year 492, following the rise of the Second Woodland Empire on its western border. Worth remembering by both names — older accounts, relics, and travelers from before the rename still only ever call it Narrow Pass, and that's not an error when they do.
 
+In Year 548 the bandits lost the pass to Tib, whose Hemfolk dug the road out from under them at its narrowest place. The carts from Ashvale found a needle standing upright in the road, and turned round. Geoffrey Elliot's army was camped in the pass at the time.
+
+## Garrison
+
+None since the seventh month of Year 548, when the Footings, Tib's company from under Oathforge, went home with Grizel Cinder. The horse traders keep the hearth going, and the bandits have come back to look at the toll.
+
 ## Location
 
 Ashvale

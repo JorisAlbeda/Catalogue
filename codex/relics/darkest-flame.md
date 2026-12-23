@@ -32,6 +32,14 @@ The company that started that week's hunt was the better part of a full warband 
 
 Fia set a condition on Senna's keeping of it, spoken plainly in front of Cade and the watching guards rather than settled privately: killing with it, under any circumstance, ends their friendship outright and marks Senna a criminal to the forest from that day on. Cade, conceding it to Senna rather than pressing his own claim further, set a narrower condition of his own — chains or not, he'll come take it back himself the day it's ever turned against Oathforge.
 
+Lost at some point between Year 540 and Year 548. Senna buried it alone. Next spring, the wood had moved.
+
+In Year 548 the forge-hands at Oathforge dug it out of the old footings with a root round its neck, and shelved it as a lamp. Senna Coldwell found it there and paid it in the cellar.
+
+The tome was not in Perrine Oswick's grave by Year 548. Fia of the Ampa was carrying it in her satchel. Tib, the mender, had it off her for a month, lost it to her again at Oathforge, and took it a second time in Shrouded Wood. It stays with whoever has told it the most. Tib has kept it lying open since then, and lets anybody speak to it who wants to.
+
+Geoffrey Elliot took it from her in the sixth month of that war, and Fia took it from him in the seventh. Tib could have had it back a few days after that, and left it with Fia on the understanding that it stays open.
+
 ## Location
 
-Currently held by Senna Coldwell, taken from Cade Marrow at Ancient City in Year 540. The tome (the Darkest Secret) was buried with Perrine Oswick, per the last account above.
+With Senna Coldwell again, as of Year 548. The tome (the Darkest Secret) was buried with Perrine Oswick, per the last account above.
